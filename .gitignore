@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Local config (secrets)
+.env
+
+# Outputs
+Excel/
+output/
+*.xlsx
+*.csv
+
+# IDE
+.vscode/
+.idea/
