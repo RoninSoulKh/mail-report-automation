@@ -1,4 +1,4 @@
-# daemon-mail-helper
+# mail-report-automation
 
 A small Python utility that reads **unseen** emails from an IMAP mailbox, extracts a few fields from the message body (via regex), and appends them into an Excel report (`.xlsx`).
 
@@ -47,7 +47,7 @@ The report will be saved into the folder defined by `OUTPUT_DIR` (default: `Exce
 List folders on the server (helps to find the exact folder name):
 
 ```bash
-python -m src.daemon_mail_helper.list_folders
+python -m src.{mail.name}_mail_helper.list_folders
 ```
 
 ## Notes
